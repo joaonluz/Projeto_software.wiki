@@ -1,3 +1,5 @@
+Grupo: João Batista de Novais Luz | Bruno Othavio Birolli
+
 1. Introdução
 
 Esta etapa apresenta o Modelo de Domínio para o sistema de assinatura "Mack Feira" (Baseado no cenário Frutas em Casa ). 
