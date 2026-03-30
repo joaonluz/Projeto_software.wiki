@@ -1,0 +1,30 @@
+1. Introdução
+
+Esta etapa apresenta o Modelo de Domínio para o sistema de assinatura "Mack Feira" (Baseado no cenário Frutas em Casa ). 
+O modelo foca nas entidades de negócio e suas regras, servindo de base para a futura implementação em Java.
+
+2. Método de Construção
+
+Seguindo o procedimento simplificado:
+Identificação de Substantivos: Foram listados termos como Assinante, Plano, Cesta, Produto e Pagamento.
+Eliminação de Redundâncias: Termos como "Site" ou "Botão" foram eliminados por serem de implementação e não de domínio.
+Dicionário de Classes:
+Assinante: O cliente identificado pelo celular.
+PlanoAssinatura: Define o contrato (Básico/Completo).
+CestaSemanal: O agrupamento de itens escolhidos para a semana.
+Produto: Itens do catálogo (Frutas, Legumes, Verduras).
+Pagamento: Registro da transação financeira.
+
+3. Diagrama de Classes de Domínio
+
+<img width="971" height="2304" alt="diagrama" src="https://github.com/user-attachments/assets/700e0a2a-ae26-4a97-a81c-ab3084ad9ab5" />
+
+4. Atributos Relevantes 
+
+Assinante: celular, nome.
+
+CestaSemanal: dataCesta, status, numeroProtocolo.
+
+Produto: nome, categoria (Fruta/Legume/Verdura).
+
+Pagamento: valorTotal, dadosCartao.
