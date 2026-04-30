@@ -53,7 +53,7 @@ https://www.figma.com/board/HMtvl9YU89rrQOCWaiVlcd/Mack-Feira---Diagrama-de-Sequ
 O diagrama contempla todas as classes identificadas a partir do domínio do problema,
 corrigindo e expandindo o modelo anterior conforme orientação.
 
-[Link do FigJam — Diagrama de Classes de Projeto]
+[Link do Figma — Diagrama de Classes de Projeto]
 https://www.figma.com/board/EsC52YcbhPHV0ULUT8wpG0/Mack-Feira---Diagrama-de-Classes-de-Projeto--ER-?node-id=0-1&t=PRJ61SjSl7ccr056-1 
 
 | Classe | Responsabilidade |
