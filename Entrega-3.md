@@ -15,7 +15,7 @@ O diagrama abaixo representa a interação entre os atores (Assinante e Operador
 e o Sistema, cobrindo todos os 25 passos do fluxo principal.
 
 [Link do Figma — Diagrama de Sequência]
-https://www.figma.com/board/HMtvl9YU89rrQOCWaiVlcd/Mack-Feira---Diagrama-de-Sequ%C3%AAncia---Assinar-Servi%C3%A7o-de-Feira?node-id=0-1&t=NmhBC1Cwbp20vDkk-1 
+https://www.figma.com/board/HMtvl9YU89rrQOCWaiVlcd/Mack-Feira---Diagrama-de-Sequ%C3%AAncia---Assinar-Servi%C3%A7o-de-Feira?node-id=0-1&t=j8NkTMev1TKgHN6w-1
 
 | Passo | Ator | Mensagem |
 |-------|------|----------|
@@ -54,7 +54,7 @@ O diagrama contempla todas as classes identificadas a partir do domínio do prob
 corrigindo e expandindo o modelo anterior conforme orientação.
 
 [Link do Figma — Diagrama de Classes de Projeto]
-https://www.figma.com/board/EsC52YcbhPHV0ULUT8wpG0/Mack-Feira---Diagrama-de-Classes-de-Projeto--ER-?node-id=0-1&t=PRJ61SjSl7ccr056-1 
+https://www.figma.com/board/EsC52YcbhPHV0ULUT8wpG0/Mack-Feira---Diagrama-de-Classes-de-Projeto--ER-?node-id=0-1&t=PsdeJhF8Z3OBDea0-1
 
 | Classe | Responsabilidade |
 |--------|-----------------|
